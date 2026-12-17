@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+
+# Build products and caches
+DerivedData/
+build/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Local secrets and temporary files
+.env
+.env.*
+!.env.example
+*.swp

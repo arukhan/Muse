@@ -1,0 +1,962 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21762" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="MU-000291">
+    <device id="retina6_12" orientation="portrait" appearance="light" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21754" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+    </dependencies>
+    <scenes>
+        <scene sceneID="MU-000001">
+            <objects>
+                <viewController storyboardIdentifier="DiscoverVC" id="MU-000002" customClass="DiscoverViewController" customModule="Muse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MU-000003">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000007" axis="vertical" alignment="fill" distribution="fill" spacing="8">
+                                <rect key="frame" x="20" y="104" width="353" height="182" />
+                                <subviews>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000008" opaque="NO" userInteractionEnabled="NO" text="Discover" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="42" />
+                                        <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="34" />
+                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000009" opaque="NO" userInteractionEnabled="NO" text="Explore art from the museum collection." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                        <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000010" axis="horizontal" alignment="center" distribution="fill" spacing="8">
+                                        <rect key="frame" x="0" y="64" width="353" height="48" />
+                                        <subviews>
+                                            <textField contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000011" opaque="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Search artworks or artists" textAlignment="natural" minimumFontSize="17" clearButtonMode="whileEditing">
+                                                <rect key="frame" x="0" y="0" width="248" height="44" />
+                                                <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                <textInputTraits key="textInputTraits" returnKeyType="search" autocorrectionType="no" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000012" constant="44" />
+                                                </constraints>
+                                            </textField>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000013" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="256" y="0" width="97" height="44" />
+                                                <color key="backgroundColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="Search">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="Search">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000014" constant="44" priority="999" />
+                                                    <constraint firstAttribute="width" id="MU-000015" constant="84" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="searchTapped:" destination="MU-000002" eventType="touchUpInside" id="MU-000070" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000016" axis="horizontal" alignment="center" distribution="fill" spacing="8">
+                                        <rect key="frame" x="0" y="120" width="353" height="48" />
+                                        <subviews>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000017" opaque="NO" userInteractionEnabled="NO" text="CLEVELAND MUSEUM OF ART" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
+                                                <color key="textColor" red="0.5058823529411764" green="0.4392156862745098" blue="0.30196078431372547" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000018" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="Filters">
+                                                    <color key="titleColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="Filters">
+                                                    <color key="titleColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000019" constant="44" priority="999" />
+                                                    <constraint firstAttribute="width" id="MU-000020" constant="84" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="filterTapped:" destination="MU-000002" eventType="touchUpInside" id="MU-000071" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="singleLine" rowHeight="136" estimatedRowHeight="136" sectionHeaderHeight="32" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000024">
+                                <rect key="frame" x="0" y="310" width="393" height="462" />
+                                <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <color key="separatorColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="ArtworkCell" rowHeight="136" id="MU-000025" customClass="ArtworkCell" customModule="Muse" customModuleProvider="target">
+                                        <rect key="frame" x="0" y="0" width="393" height="136" />
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES" />
+                                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="MU-000025" id="MU-000026">
+                                            <rect key="frame" x="0" y="0" width="365" height="135.5" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" image="ArtworkPlaceholder" id="MU-000027">
+                                                    <rect key="frame" x="20" y="16" width="104" height="104" />
+                                                    <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" id="MU-000028" constant="104" />
+                                                        <constraint firstAttribute="height" id="MU-000029" constant="104" />
+                                                    </constraints>
+                                                </imageView>
+                                                <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000030" axis="vertical" alignment="fill" distribution="fill" spacing="4">
+                                                    <rect key="frame" x="138" y="23" width="220" height="90" />
+                                                    <subviews>
+                                                        <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000031" opaque="NO" userInteractionEnabled="NO" text="Water Lilies" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                            <rect key="frame" x="0" y="0" width="220" height="44" />
+                                                            <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="19" />
+                                                            <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                            <nil key="highlightedColor" />
+                                                        </label>
+                                                        <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000032" opaque="NO" userInteractionEnabled="NO" text="Claude Monet" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                            <rect key="frame" x="0" y="48" width="220" height="20" />
+                                                            <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                            <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                            <nil key="highlightedColor" />
+                                                        </label>
+                                                        <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000033" opaque="NO" userInteractionEnabled="NO" text="1906" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                            <rect key="frame" x="0" y="72" width="220" height="17" />
+                                                            <fontDescription key="fontDescription" type="system" pointSize="12" weight="medium" />
+                                                            <color key="textColor" red="0.5058823529411764" green="0.4392156862745098" blue="0.30196078431372547" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                            <nil key="highlightedColor" />
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="MU-000027" firstAttribute="leading" id="MU-000034" secondItem="MU-000026" secondAttribute="leading" constant="20" />
+                                                <constraint firstItem="MU-000027" firstAttribute="centerY" id="MU-000035" secondItem="MU-000026" secondAttribute="centerY" />
+                                                <constraint firstItem="MU-000030" firstAttribute="leading" id="MU-000036" secondItem="MU-000027" secondAttribute="trailing" constant="14" />
+                                                <constraint firstItem="MU-000030" firstAttribute="trailing" id="MU-000037" secondItem="MU-000026" secondAttribute="trailing" constant="-10" />
+                                                <constraint firstItem="MU-000030" firstAttribute="centerY" id="MU-000038" secondItem="MU-000026" secondAttribute="centerY" />
+                                                <constraint firstItem="MU-000030" firstAttribute="top" id="MU-000039" secondItem="MU-000026" secondAttribute="top" constant="8" relation="greaterThanOrEqual" />
+                                                <constraint firstItem="MU-000030" firstAttribute="bottom" id="MU-000040" secondItem="MU-000026" secondAttribute="bottom" constant="-8" relation="lessThanOrEqual" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="artworkImageView" destination="MU-000027" id="MU-000041" />
+                                            <outlet property="titleLabel" destination="MU-000031" id="MU-000042" />
+                                            <outlet property="artistLabel" destination="MU-000032" id="MU-000043" />
+                                            <outlet property="dateLabel" destination="MU-000033" id="MU-000044" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000049" axis="vertical" alignment="fill" distribution="fill" spacing="14">
+                                <rect key="frame" x="32" y="260" width="329" height="160" />
+                                <subviews>
+                                    <activityIndicatorView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000050" opaque="NO" hidesWhenStopped="YES" style="medium">
+                                        <rect key="frame" x="0" y="0" width="353" height="24" />
+                                        <color key="color" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                    </activityIndicatorView>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000051" opaque="NO" userInteractionEnabled="NO" text="Opening the gallery…" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="25" />
+                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000052" opaque="NO" userInteractionEnabled="NO" text="Discovering artworks from the museum." textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                        <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000053" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                        <rect key="frame" x="0" y="0" width="353" height="48" />
+                                        <color key="backgroundColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                        <state key="normal" title="Try again">
+                                            <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <state key="disabled" title="Try again">
+                                            <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <constraints>
+                                            <constraint firstAttribute="height" id="MU-000054" constant="48" priority="999" />
+                                        </constraints>
+                                        <connections>
+                                            <action selector="retryTapped:" destination="MU-000002" eventType="touchUpInside" id="MU-000072" />
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MU-000004" />
+                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="MU-000007" firstAttribute="leading" id="MU-000021" secondItem="MU-000004" secondAttribute="leading" constant="20" />
+                            <constraint firstItem="MU-000007" firstAttribute="trailing" id="MU-000022" secondItem="MU-000004" secondAttribute="trailing" constant="-20" />
+                            <constraint firstItem="MU-000007" firstAttribute="top" id="MU-000023" secondItem="MU-000004" secondAttribute="top" constant="12" />
+                            <constraint firstItem="MU-000024" firstAttribute="top" id="MU-000045" secondItem="MU-000007" secondAttribute="bottom" constant="10" />
+                            <constraint firstItem="MU-000024" firstAttribute="leading" id="MU-000046" secondItem="MU-000004" secondAttribute="leading" />
+                            <constraint firstItem="MU-000024" firstAttribute="trailing" id="MU-000047" secondItem="MU-000004" secondAttribute="trailing" />
+                            <constraint firstItem="MU-000024" firstAttribute="bottom" id="MU-000048" secondItem="MU-000004" secondAttribute="bottom" />
+                            <constraint firstItem="MU-000049" firstAttribute="leading" id="MU-000055" secondItem="MU-000003" secondAttribute="leading" constant="32" />
+                            <constraint firstItem="MU-000049" firstAttribute="trailing" id="MU-000056" secondItem="MU-000003" secondAttribute="trailing" constant="-32" />
+                            <constraint firstItem="MU-000049" firstAttribute="centerY" id="MU-000057" secondItem="MU-000024" secondAttribute="centerY" />
+                            <constraint firstItem="MU-000049" firstAttribute="top" id="MU-000058" secondItem="MU-000024" secondAttribute="top" constant="8" relation="greaterThanOrEqual" />
+                            <constraint firstItem="MU-000049" firstAttribute="bottom" id="MU-000059" secondItem="MU-000024" secondAttribute="bottom" constant="-8" relation="lessThanOrEqual" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="MUSE" id="MU-000005" />
+                    <connections>
+                        <outlet property="searchField" destination="MU-000011" id="MU-000060" />
+                        <outlet property="searchButton" destination="MU-000013" id="MU-000061" />
+                        <outlet property="filtersButton" destination="MU-000018" id="MU-000062" />
+                        <outlet property="countLabel" destination="MU-000017" id="MU-000063" />
+                        <outlet property="tableView" destination="MU-000024" id="MU-000064" />
+                        <outlet property="statusStack" destination="MU-000049" id="MU-000065" />
+                        <outlet property="activityIndicator" destination="MU-000050" id="MU-000066" />
+                        <outlet property="statusTitle" destination="MU-000051" id="MU-000067" />
+                        <outlet property="statusMessage" destination="MU-000052" id="MU-000068" />
+                        <outlet property="retryButton" destination="MU-000053" id="MU-000069" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000006" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="400" y="0" />
+        </scene>
+        <scene sceneID="MU-000073">
+            <objects>
+                <viewController storyboardIdentifier="ArtworkDetailsVC" id="MU-000074" customClass="ArtworkDetailsViewController" customModule="Muse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MU-000075">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000079" clipsSubviews="YES" multipleTouchEnabled="YES" keyboardDismissMode="onDrag">
+                                <rect key="frame" x="0" y="100" width="393" height="670" />
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000082" axis="vertical" alignment="fill" distribution="fill" spacing="14">
+                                        <rect key="frame" x="20" y="16" width="353" height="640" />
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" image="ArtworkPlaceholder" id="MU-000092">
+                                                <rect key="frame" x="0" y="0" width="353" height="260" />
+                                                <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000093" constant="260" />
+                                                </constraints>
+                                            </imageView>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000094" opaque="NO" userInteractionEnabled="NO" text="IMPRESSIONISM" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
+                                                <color key="textColor" red="0.5058823529411764" green="0.4392156862745098" blue="0.30196078431372547" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000095" opaque="NO" userInteractionEnabled="NO" text="Water Lilies" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="32" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000096" opaque="NO" userInteractionEnabled="NO" text="Claude Monet" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="18" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000097" opaque="NO" userInteractionEnabled="NO" text="1906" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000098" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="+  Add to Collection">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="+  Add to Collection">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000099" constant="48" priority="999" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="collectTapped:" destination="MU-000074" eventType="touchUpInside" id="MU-000124" />
+                                                </connections>
+                                            </button>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000100" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="♡  Save to Favorites">
+                                                    <color key="titleColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="♡  Save to Favorites">
+                                                    <color key="titleColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000101" constant="48" priority="999" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="favoriteTapped:" destination="MU-000074" eventType="touchUpInside" id="MU-000125" />
+                                                </connections>
+                                            </button>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000102" opaque="NO" userInteractionEnabled="NO" text="Not in a personal exhibition yet." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="13" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000103">
+                                                <rect key="frame" x="0" y="0" width="353" height="1" />
+                                                <color key="backgroundColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000104" constant="1" />
+                                                </constraints>
+                                            </view>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000105" opaque="NO" userInteractionEnabled="NO" text="About the artwork" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="23" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000106" opaque="NO" userInteractionEnabled="NO" text="Artwork description provided by the museum." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000107">
+                                                <rect key="frame" x="0" y="0" width="353" height="1" />
+                                                <color key="backgroundColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000108" constant="1" />
+                                                </constraints>
+                                            </view>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000109" opaque="NO" userInteractionEnabled="NO" text="Artwork information" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="23" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000110" opaque="NO" userInteractionEnabled="NO" text="Museum: Cleveland Museum of Art" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000111" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="View museum record ↗">
+                                                    <color key="titleColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="View museum record ↗">
+                                                    <color key="titleColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000112" constant="48" priority="999" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="recordTapped:" destination="MU-000074" eventType="touchUpInside" id="MU-000126" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <viewLayoutGuide key="contentLayoutGuide" id="MU-000080" />
+                                <viewLayoutGuide key="frameLayoutGuide" id="MU-000081" />
+                                <constraints>
+                                    <constraint firstItem="MU-000082" firstAttribute="leading" id="MU-000083" secondItem="MU-000080" secondAttribute="leading" constant="20" />
+                                    <constraint firstItem="MU-000082" firstAttribute="trailing" id="MU-000084" secondItem="MU-000080" secondAttribute="trailing" constant="-20" />
+                                    <constraint firstItem="MU-000082" firstAttribute="top" id="MU-000085" secondItem="MU-000080" secondAttribute="top" constant="20" />
+                                    <constraint firstItem="MU-000082" firstAttribute="bottom" id="MU-000086" secondItem="MU-000080" secondAttribute="bottom" constant="-24" />
+                                    <constraint firstItem="MU-000082" firstAttribute="width" id="MU-000087" secondItem="MU-000081" secondAttribute="width" constant="-40" />
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MU-000076" />
+                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="MU-000079" firstAttribute="leading" id="MU-000088" secondItem="MU-000076" secondAttribute="leading" />
+                            <constraint firstItem="MU-000079" firstAttribute="trailing" id="MU-000089" secondItem="MU-000076" secondAttribute="trailing" />
+                            <constraint firstItem="MU-000079" firstAttribute="top" id="MU-000090" secondItem="MU-000076" secondAttribute="top" />
+                            <constraint firstItem="MU-000079" firstAttribute="bottom" id="MU-000091" secondItem="MU-000076" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Artwork" id="MU-000077" />
+                    <connections>
+                        <outlet property="artworkImageView" destination="MU-000092" id="MU-000113" />
+                        <outlet property="styleLabel" destination="MU-000094" id="MU-000114" />
+                        <outlet property="titleLabel" destination="MU-000095" id="MU-000115" />
+                        <outlet property="artistLabel" destination="MU-000096" id="MU-000116" />
+                        <outlet property="dateLabel" destination="MU-000097" id="MU-000117" />
+                        <outlet property="descriptionLabel" destination="MU-000106" id="MU-000118" />
+                        <outlet property="metadataLabel" destination="MU-000110" id="MU-000119" />
+                        <outlet property="collectButton" destination="MU-000098" id="MU-000120" />
+                        <outlet property="favoriteButton" destination="MU-000100" id="MU-000121" />
+                        <outlet property="recordButton" destination="MU-000111" id="MU-000122" />
+                        <outlet property="collectionStatusLabel" destination="MU-000102" id="MU-000123" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000078" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="900" y="0" />
+        </scene>
+        <scene sceneID="MU-000127">
+            <objects>
+                <viewController storyboardIdentifier="FiltersVC" id="MU-000128" customClass="FiltersViewController" customModule="Muse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MU-000129">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000133" clipsSubviews="YES" multipleTouchEnabled="YES" keyboardDismissMode="onDrag">
+                                <rect key="frame" x="0" y="100" width="393" height="670" />
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000136" axis="vertical" alignment="fill" distribution="fill" spacing="14">
+                                        <rect key="frame" x="20" y="16" width="353" height="640" />
+                                        <subviews>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000146" opaque="NO" userInteractionEnabled="NO" text="Refine the gallery" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="32" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000147" opaque="NO" userInteractionEnabled="NO" text="Filter the current search (up to 50 public-domain artworks)." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000148">
+                                                <rect key="frame" x="0" y="0" width="353" height="1" />
+                                                <color key="backgroundColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000149" constant="1" />
+                                                </constraints>
+                                            </view>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000150" opaque="NO" userInteractionEnabled="NO" text="Artwork preferences" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="22" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000151" axis="horizontal" alignment="center" distribution="fill" spacing="12">
+                                                <rect key="frame" x="20" y="0" width="353" height="100" />
+                                                <subviews>
+                                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000152" opaque="NO" userInteractionEnabled="NO" text="Only artworks with images" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                        <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <nil key="highlightedColor" />
+                                                    </label>
+                                                    <switch contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000153" opaque="NO" horizontalHuggingPriority="750" verticalHuggingPriority="750" on="YES">
+                                                        <rect key="frame" x="0" y="0" width="51" height="31" />
+                                                        <color key="onTintColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                    </switch>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000154" axis="horizontal" alignment="center" distribution="fill" spacing="12">
+                                                <rect key="frame" x="20" y="0" width="353" height="100" />
+                                                <subviews>
+                                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000155" opaque="NO" userInteractionEnabled="NO" text="Paintings only" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                        <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <nil key="highlightedColor" />
+                                                    </label>
+                                                    <switch contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000156" opaque="NO" horizontalHuggingPriority="750" verticalHuggingPriority="750" on="NO">
+                                                        <rect key="frame" x="0" y="0" width="51" height="31" />
+                                                        <color key="onTintColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                    </switch>
+                                                </subviews>
+                                            </stackView>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000157">
+                                                <rect key="frame" x="0" y="0" width="353" height="1" />
+                                                <color key="backgroundColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000158" constant="1" />
+                                                </constraints>
+                                            </view>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000159" opaque="NO" userInteractionEnabled="NO" text="Sort by creation date" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="22" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <segmentedControl contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000160" opaque="NO" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0">
+                                                <rect key="frame" x="0" y="0" width="353" height="36" />
+                                                <segments>
+                                                    <segment title="Relevance" />
+                                                    <segment title="Newest" />
+                                                    <segment title="Oldest" />
+                                                </segments>
+                                                <color key="selectedSegmentTintColor" red="0.8431372549019608" green="0.8705882352941177" blue="0.8117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000161" constant="36" />
+                                                </constraints>
+                                            </segmentedControl>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000162" opaque="NO" userInteractionEnabled="NO" text="These filters apply to the results already returned by the museum." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="13" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000163" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="Apply filters">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="Apply filters">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000164" constant="48" priority="999" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="applyTapped:" destination="MU-000128" eventType="touchUpInside" id="MU-000169" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <viewLayoutGuide key="contentLayoutGuide" id="MU-000134" />
+                                <viewLayoutGuide key="frameLayoutGuide" id="MU-000135" />
+                                <constraints>
+                                    <constraint firstItem="MU-000136" firstAttribute="leading" id="MU-000137" secondItem="MU-000134" secondAttribute="leading" constant="20" />
+                                    <constraint firstItem="MU-000136" firstAttribute="trailing" id="MU-000138" secondItem="MU-000134" secondAttribute="trailing" constant="-20" />
+                                    <constraint firstItem="MU-000136" firstAttribute="top" id="MU-000139" secondItem="MU-000134" secondAttribute="top" constant="20" />
+                                    <constraint firstItem="MU-000136" firstAttribute="bottom" id="MU-000140" secondItem="MU-000134" secondAttribute="bottom" constant="-24" />
+                                    <constraint firstItem="MU-000136" firstAttribute="width" id="MU-000141" secondItem="MU-000135" secondAttribute="width" constant="-40" />
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MU-000130" />
+                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="MU-000133" firstAttribute="leading" id="MU-000142" secondItem="MU-000130" secondAttribute="leading" />
+                            <constraint firstItem="MU-000133" firstAttribute="trailing" id="MU-000143" secondItem="MU-000130" secondAttribute="trailing" />
+                            <constraint firstItem="MU-000133" firstAttribute="top" id="MU-000144" secondItem="MU-000130" secondAttribute="top" />
+                            <constraint firstItem="MU-000133" firstAttribute="bottom" id="MU-000145" secondItem="MU-000130" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Filters" id="MU-000131" />
+                    <connections>
+                        <outlet property="imagesSwitch" destination="MU-000153" id="MU-000165" />
+                        <outlet property="paintingsSwitch" destination="MU-000156" id="MU-000166" />
+                        <outlet property="sortControl" destination="MU-000160" id="MU-000167" />
+                        <outlet property="applyButton" destination="MU-000163" id="MU-000168" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000132" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1400" y="0" />
+        </scene>
+        <scene sceneID="MU-000170">
+            <objects>
+                <viewController storyboardIdentifier="CurateVC" id="MU-000171" customClass="CurateViewController" customModule="Muse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MU-000172">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <scrollView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000176" clipsSubviews="YES" multipleTouchEnabled="YES" keyboardDismissMode="onDrag">
+                                <rect key="frame" x="0" y="100" width="393" height="670" />
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000179" axis="vertical" alignment="fill" distribution="fill" spacing="14">
+                                        <rect key="frame" x="20" y="16" width="353" height="640" />
+                                        <subviews>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000189" opaque="NO" userInteractionEnabled="NO" text="Curate an exhibition" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="31" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000190" opaque="NO" userInteractionEnabled="NO" text="Give this artwork a place in your own museum." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000191" axis="horizontal" alignment="center" distribution="fill" spacing="14">
+                                                <rect key="frame" x="0" y="86" width="353" height="104" />
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" image="ArtworkPlaceholder" id="MU-000192">
+                                                        <rect key="frame" x="0" y="0" width="96" height="96" />
+                                                        <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" id="MU-000193" constant="96" />
+                                                            <constraint firstAttribute="width" id="MU-000194" constant="96" />
+                                                        </constraints>
+                                                    </imageView>
+                                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000195" opaque="NO" userInteractionEnabled="NO" text="Artwork title&#10;Artist" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                        <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="18" />
+                                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <nil key="highlightedColor" />
+                                                    </label>
+                                                </subviews>
+                                            </stackView>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000196">
+                                                <rect key="frame" x="0" y="0" width="353" height="1" />
+                                                <color key="backgroundColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000197" constant="1" />
+                                                </constraints>
+                                            </view>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000198" opaque="NO" userInteractionEnabled="NO" text="Choose an existing exhibition or create a new one." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                                <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000199" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="Choose existing exhibition">
+                                                    <color key="titleColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="Choose existing exhibition">
+                                                    <color key="titleColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000200" constant="48" priority="999" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="chooseTapped:" destination="MU-000171" eventType="touchUpInside" id="MU-000216" />
+                                                </connections>
+                                            </button>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000201" opaque="NO" userInteractionEnabled="NO" text="Exhibition name" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="15" weight="semibold" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <textField contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000202" opaque="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="e.g. Mythology &amp; Legends" textAlignment="natural" minimumFontSize="17" clearButtonMode="whileEditing">
+                                                <rect key="frame" x="0" y="0" width="353" height="44" />
+                                                <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                <textInputTraits key="textInputTraits" returnKeyType="done" autocorrectionType="no" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000203" constant="44" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="nameChanged:" destination="MU-000171" eventType="editingChanged" id="MU-000217" />
+                                                </connections>
+                                            </textField>
+                                            <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000204" opaque="NO" userInteractionEnabled="NO" text="Description (optional)" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                <rect key="frame" x="0" y="0" width="353" height="26" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="15" weight="semibold" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <nil key="highlightedColor" />
+                                            </label>
+                                            <textField contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000205" opaque="NO" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="What inspires this collection?" textAlignment="natural" minimumFontSize="17" clearButtonMode="whileEditing">
+                                                <rect key="frame" x="0" y="0" width="353" height="44" />
+                                                <color key="backgroundColor" red="1.0" green="1.0" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                                <textInputTraits key="textInputTraits" returnKeyType="done" autocorrectionType="no" />
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000206" constant="44" />
+                                                </constraints>
+                                            </textField>
+                                            <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000207" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                                <rect key="frame" x="0" y="0" width="353" height="48" />
+                                                <color key="backgroundColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                                <state key="normal" title="Save artwork">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <state key="disabled" title="Save artwork">
+                                                    <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                </state>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="MU-000208" constant="48" priority="999" />
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="saveTapped:" destination="MU-000171" eventType="touchUpInside" id="MU-000218" />
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <viewLayoutGuide key="contentLayoutGuide" id="MU-000177" />
+                                <viewLayoutGuide key="frameLayoutGuide" id="MU-000178" />
+                                <constraints>
+                                    <constraint firstItem="MU-000179" firstAttribute="leading" id="MU-000180" secondItem="MU-000177" secondAttribute="leading" constant="20" />
+                                    <constraint firstItem="MU-000179" firstAttribute="trailing" id="MU-000181" secondItem="MU-000177" secondAttribute="trailing" constant="-20" />
+                                    <constraint firstItem="MU-000179" firstAttribute="top" id="MU-000182" secondItem="MU-000177" secondAttribute="top" constant="20" />
+                                    <constraint firstItem="MU-000179" firstAttribute="bottom" id="MU-000183" secondItem="MU-000177" secondAttribute="bottom" constant="-24" />
+                                    <constraint firstItem="MU-000179" firstAttribute="width" id="MU-000184" secondItem="MU-000178" secondAttribute="width" constant="-40" />
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MU-000173" />
+                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="MU-000176" firstAttribute="leading" id="MU-000185" secondItem="MU-000173" secondAttribute="leading" />
+                            <constraint firstItem="MU-000176" firstAttribute="trailing" id="MU-000186" secondItem="MU-000173" secondAttribute="trailing" />
+                            <constraint firstItem="MU-000176" firstAttribute="top" id="MU-000187" secondItem="MU-000173" secondAttribute="top" />
+                            <constraint firstItem="MU-000176" firstAttribute="bottom" id="MU-000188" secondItem="MU-000173" secondAttribute="bottom" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Add to Collection" id="MU-000174" />
+                    <connections>
+                        <outlet property="previewImage" destination="MU-000192" id="MU-000209" />
+                        <outlet property="artworkLabel" destination="MU-000195" id="MU-000210" />
+                        <outlet property="nameField" destination="MU-000202" id="MU-000211" />
+                        <outlet property="noteField" destination="MU-000205" id="MU-000212" />
+                        <outlet property="chooseButton" destination="MU-000199" id="MU-000213" />
+                        <outlet property="saveButton" destination="MU-000207" id="MU-000214" />
+                        <outlet property="hintLabel" destination="MU-000198" id="MU-000215" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000175" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="1900" y="0" />
+        </scene>
+        <scene sceneID="MU-000219">
+            <objects>
+                <viewController storyboardIdentifier="MuseumVC" id="MU-000220" customClass="MuseumViewController" customModule="Muse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MU-000221">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+                        <subviews>
+                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000225" axis="vertical" alignment="fill" distribution="fill" spacing="10">
+                                <rect key="frame" x="20" y="104" width="353" height="175" />
+                                <subviews>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000226" opaque="NO" userInteractionEnabled="NO" text="My Museum" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="34" />
+                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000227" opaque="NO" userInteractionEnabled="NO" text="Art that speaks to you." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                        <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000228" opaque="NO" userInteractionEnabled="NO" text="0 collections   ·   0 artworks   ·   0 favorites" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="13" weight="medium" />
+                                        <color key="textColor" red="0.5058823529411764" green="0.4392156862745098" blue="0.30196078431372547" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <segmentedControl contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000229" opaque="NO" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0">
+                                        <rect key="frame" x="0" y="0" width="353" height="36" />
+                                        <segments>
+                                            <segment title="Exhibitions" />
+                                            <segment title="Favorites" />
+                                        </segments>
+                                        <color key="selectedSegmentTintColor" red="0.8431372549019608" green="0.8705882352941177" blue="0.8117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <constraints>
+                                            <constraint firstAttribute="height" id="MU-000230" constant="36" />
+                                        </constraints>
+                                        <connections>
+                                            <action selector="modeChanged:" destination="MU-000220" eventType="valueChanged" id="MU-000276" />
+                                        </connections>
+                                    </segmentedControl>
+                                </subviews>
+                            </stackView>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="grouped" separatorStyle="singleLine" rowHeight="136" estimatedRowHeight="136" sectionHeaderHeight="32" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000234">
+                                <rect key="frame" x="0" y="284" width="393" height="490" />
+                                <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <color key="separatorColor" red="0.8627450980392157" green="0.8352941176470589" blue="0.7843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="ArtworkCell" rowHeight="136" id="MU-000235" customClass="ArtworkCell" customModule="Muse" customModuleProvider="target">
+                                        <rect key="frame" x="0" y="0" width="393" height="136" />
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES" />
+                                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="MU-000235" id="MU-000236">
+                                            <rect key="frame" x="0" y="0" width="365" height="135.5" />
+                                            <autoresizingMask key="autoresizingMask" />
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" image="ArtworkPlaceholder" id="MU-000237">
+                                                    <rect key="frame" x="20" y="16" width="104" height="104" />
+                                                    <color key="backgroundColor" red="0.9176470588235294" green="0.8901960784313725" blue="0.8431372549019608" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" id="MU-000238" constant="104" />
+                                                        <constraint firstAttribute="height" id="MU-000239" constant="104" />
+                                                    </constraints>
+                                                </imageView>
+                                                <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000240" axis="vertical" alignment="fill" distribution="fill" spacing="4">
+                                                    <rect key="frame" x="138" y="23" width="220" height="90" />
+                                                    <subviews>
+                                                        <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000241" opaque="NO" userInteractionEnabled="NO" text="Water Lilies" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                            <rect key="frame" x="0" y="0" width="220" height="44" />
+                                                            <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="19" />
+                                                            <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                            <nil key="highlightedColor" />
+                                                        </label>
+                                                        <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000242" opaque="NO" userInteractionEnabled="NO" text="Claude Monet" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                            <rect key="frame" x="0" y="48" width="220" height="20" />
+                                                            <fontDescription key="fontDescription" type="system" pointSize="14" />
+                                                            <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                            <nil key="highlightedColor" />
+                                                        </label>
+                                                        <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000243" opaque="NO" userInteractionEnabled="NO" text="1906" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                                            <rect key="frame" x="0" y="72" width="220" height="17" />
+                                                            <fontDescription key="fontDescription" type="system" pointSize="12" weight="medium" />
+                                                            <color key="textColor" red="0.5058823529411764" green="0.4392156862745098" blue="0.30196078431372547" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                            <nil key="highlightedColor" />
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="MU-000237" firstAttribute="leading" id="MU-000244" secondItem="MU-000236" secondAttribute="leading" constant="20" />
+                                                <constraint firstItem="MU-000237" firstAttribute="centerY" id="MU-000245" secondItem="MU-000236" secondAttribute="centerY" />
+                                                <constraint firstItem="MU-000240" firstAttribute="leading" id="MU-000246" secondItem="MU-000237" secondAttribute="trailing" constant="14" />
+                                                <constraint firstItem="MU-000240" firstAttribute="trailing" id="MU-000247" secondItem="MU-000236" secondAttribute="trailing" constant="-10" />
+                                                <constraint firstItem="MU-000240" firstAttribute="centerY" id="MU-000248" secondItem="MU-000236" secondAttribute="centerY" />
+                                                <constraint firstItem="MU-000240" firstAttribute="top" id="MU-000249" secondItem="MU-000236" secondAttribute="top" constant="8" relation="greaterThanOrEqual" />
+                                                <constraint firstItem="MU-000240" firstAttribute="bottom" id="MU-000250" secondItem="MU-000236" secondAttribute="bottom" constant="-8" relation="lessThanOrEqual" />
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="artworkImageView" destination="MU-000237" id="MU-000251" />
+                                            <outlet property="titleLabel" destination="MU-000241" id="MU-000252" />
+                                            <outlet property="artistLabel" destination="MU-000242" id="MU-000253" />
+                                            <outlet property="dateLabel" destination="MU-000243" id="MU-000254" />
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <stackView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000259" axis="vertical" alignment="fill" distribution="fill" spacing="14">
+                                <rect key="frame" x="32" y="260" width="329" height="160" />
+                                <subviews>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000260" opaque="NO" userInteractionEnabled="NO" text="Your museum begins here" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" name="Georgia" family="Georgia" pointSize="25" />
+                                        <color key="textColor" red="0.1450980392156863" green="0.15294117647058825" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <label contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000261" opaque="NO" userInteractionEnabled="NO" text="Find an artwork and add it to your first exhibition." textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO">
+                                        <rect key="frame" x="0" y="0" width="353" height="26" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="15" />
+                                        <color key="textColor" red="0.403921568627451" green="0.4" blue="0.3686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <nil key="highlightedColor" />
+                                    </label>
+                                    <button contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MU-000262" opaque="NO" buttonType="system" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation">
+                                        <rect key="frame" x="0" y="0" width="353" height="48" />
+                                        <color key="backgroundColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="16" weight="medium" />
+                                        <state key="normal" title="Explore art">
+                                            <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <state key="disabled" title="Explore art">
+                                            <color key="titleColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        </state>
+                                        <constraints>
+                                            <constraint firstAttribute="height" id="MU-000263" constant="48" priority="999" />
+                                        </constraints>
+                                        <connections>
+                                            <action selector="exploreTapped:" destination="MU-000220" eventType="touchUpInside" id="MU-000277" />
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MU-000222" />
+                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint firstItem="MU-000225" firstAttribute="leading" id="MU-000231" secondItem="MU-000222" secondAttribute="leading" constant="20" />
+                            <constraint firstItem="MU-000225" firstAttribute="trailing" id="MU-000232" secondItem="MU-000222" secondAttribute="trailing" constant="-20" />
+                            <constraint firstItem="MU-000225" firstAttribute="top" id="MU-000233" secondItem="MU-000222" secondAttribute="top" constant="12" />
+                            <constraint firstItem="MU-000234" firstAttribute="top" id="MU-000255" secondItem="MU-000225" secondAttribute="bottom" constant="10" />
+                            <constraint firstItem="MU-000234" firstAttribute="leading" id="MU-000256" secondItem="MU-000222" secondAttribute="leading" />
+                            <constraint firstItem="MU-000234" firstAttribute="trailing" id="MU-000257" secondItem="MU-000222" secondAttribute="trailing" />
+                            <constraint firstItem="MU-000234" firstAttribute="bottom" id="MU-000258" secondItem="MU-000222" secondAttribute="bottom" />
+                            <constraint firstItem="MU-000259" firstAttribute="leading" id="MU-000264" secondItem="MU-000221" secondAttribute="leading" constant="32" />
+                            <constraint firstItem="MU-000259" firstAttribute="trailing" id="MU-000265" secondItem="MU-000221" secondAttribute="trailing" constant="-32" />
+                            <constraint firstItem="MU-000259" firstAttribute="centerY" id="MU-000266" secondItem="MU-000234" secondAttribute="centerY" />
+                            <constraint firstItem="MU-000259" firstAttribute="top" id="MU-000267" secondItem="MU-000234" secondAttribute="top" constant="8" relation="greaterThanOrEqual" />
+                            <constraint firstItem="MU-000259" firstAttribute="bottom" id="MU-000268" secondItem="MU-000234" secondAttribute="bottom" constant="-8" relation="lessThanOrEqual" />
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="My Museum" id="MU-000223" />
+                    <connections>
+                        <outlet property="statsLabel" destination="MU-000228" id="MU-000269" />
+                        <outlet property="modeControl" destination="MU-000229" id="MU-000270" />
+                        <outlet property="tableView" destination="MU-000234" id="MU-000271" />
+                        <outlet property="emptyStack" destination="MU-000259" id="MU-000272" />
+                        <outlet property="emptyTitle" destination="MU-000260" id="MU-000273" />
+                        <outlet property="emptyMessage" destination="MU-000261" id="MU-000274" />
+                        <outlet property="exploreButton" destination="MU-000262" id="MU-000275" />
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000224" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="400" y="1000" />
+        </scene>
+        <scene sceneID="MU-000278">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="MU-000279" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Discover" image="DiscoverIcon" id="MU-000280" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="MU-000281">
+                        <rect key="frame" x="0" y="59" width="393" height="44" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="MU-000002" kind="relationship" relationship="rootViewController" id="MU-000282" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000283" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-120" y="0" />
+        </scene>
+        <scene sceneID="MU-000284">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="MU-000285" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="My Museum" image="MuseumIcon" id="MU-000286" />
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="MU-000287">
+                        <rect key="frame" x="0" y="59" width="393" height="44" />
+                        <autoresizingMask key="autoresizingMask" />
+                    </navigationBar>
+                    <connections>
+                        <segue destination="MU-000220" kind="relationship" relationship="rootViewController" id="MU-000288" />
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000289" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-120" y="1000" />
+        </scene>
+        <scene sceneID="MU-000290">
+            <objects>
+                <tabBarController id="MU-000291" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="MU-000292">
+                        <rect key="frame" x="0" y="769" width="393" height="83" />
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES" />
+                        <color key="backgroundColor" red="0.9686274509803922" green="0.9568627450980393" blue="0.9294117647058824" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <color key="tintColor" red="0.27450980392156865" green="0.32941176470588235" blue="0.2627450980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                    </tabBar>
+                    <connections>
+                        <segue destination="MU-000279" kind="relationship" relationship="viewControllers" id="MU-000293" />
+                        <segue destination="MU-000285" kind="relationship" relationship="viewControllers" id="MU-000294" />
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MU-000295" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="-650" y="500" />
+        </scene>
+    </scenes>
+    <resources>
+        <image name="ArtworkPlaceholder" width="480" height="320" />
+        <image name="DiscoverIcon" width="25" height="25" />
+        <image name="MuseumIcon" width="25" height="25" />
+    </resources>
+</document>
